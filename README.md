@@ -6,6 +6,8 @@ It works for any exam with an outline and multiple-choice questions: cloud and I
 
 The template holds no content of a real exam. It ships a small sample certification about Git, so you can try every part before you write a line.
 
+> **AI usage disclosure**: This codebase was written with LLM-based tools. It is reviewed and tested, but bugs and odd patterns are possible. Review before relying on it in production.
+
 ## What you get
 
 - **A study application** that runs on your computer:
